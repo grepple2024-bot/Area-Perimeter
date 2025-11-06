@@ -12,8 +12,8 @@ while True:
     width = int(width)
     height = int(height)
 
-    print(width * height)
-    print(2 * (width + height))
+    print("Area: ",(width * height))
+    print("Perimeter: ",(2 * (width + height)))
 
     again = input("Press enter to continue, anything else to stop: ")
     if again != "":
